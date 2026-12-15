@@ -3162,40 +3162,6 @@ Local demand changes with seasons, weather, events, and news. Keyword tools alon
 - Watch for new “near me” services competitors add and only follow if you actually offer them.
 - If Insights show many calls but few website visits, improve the listing first. If the reverse is true, improve the location pages and conversion paths.
 
-#### Structuring Landing Pages for Multiple Locations
-
-Multi-location brands need a clear architecture so users and crawlers can find the right place.
-
-**Recommended URL Patterns**
-
-- Prefer subdirectories: `example.com/locations/austin/` and `example.com/locations/dallas/`.
-- Subdomains (`austin.example.com`) split equity and make tracking harder for most small and mid-size sites.
-- Keep a hub page at `/locations/` that lists every location with NAP and links.
-
-**Each Location Page Should Include**
-
-1. Unique H1 and intro for that location.
-2. Full NAP, hours, parking, and service area.
-3. Embedded map and driving directions.
-4. Location-specific photos and team names.
-5. Services offered at that location (they are not always identical).
-6. Reviews that mention that location.
-7. LocalBusiness (or a more specific type such as Dentist or Restaurant) schema with that location’s details.
-8. A unique meta title (`Family Dentist in Round Rock | Riverside Dental`).
-
-**Technical Details**
-
-- One canonical URL per location; do not let HTTP, HTTPS, www, and trailing-slash variants compete.
-- If a location closes, 301 to the hub or the nearest active location and update GBP.
-- Use consistent internal links from the header, footer, and hub page.
-- For brands with both a national blog and local pages, link from relevant articles to the right location rather than only to the homepage.
-
-**When Not to Make a Location Page**
-
-- You do not have staff, inventory, or a real service presence there.
-- The only difference would be the city name.
-- The “location” is just a keyword you hope to rank for.
-
 ### Local Citations and Directory Listings
 
 Citations are online mentions of your business name, address, and phone number. They appear in directories, maps, social profiles, and industry sites. Consistent citations help search engines confirm that your business is real, where it operates, and how to contact it.
