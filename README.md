@@ -3188,7 +3188,7 @@ Manual citation building still works for a handful of listings. Past a few locat
 
 - **[Moz Local](https://moz.com/products/local)**: Listing distribution and duplicate suppression for many small businesses.
 - **[Whitespark](https://whitespark.ca/)**: Strong citation discovery and local link prospecting.
-- **[Google Business Profile bulk management](https://support.google.com/business/answer/7337243)**: Important for enterprises with many locations.
+- **[Google Business Profile bulk management](https://support.google.com/business/answer/3217744)**: Important for enterprises with many locations.
 - **Spreadsheets**: Still useful as a master NAP record even when a paid tool does the publishing.
 
 **Tool Selection Tips**
@@ -3272,6 +3272,7 @@ Local listings drift. Staff change hours, marketing teams add tracking numbers, 
 8. Photos are recent enough to represent the business.
 
 **Documentation**
+
 Keep a simple source-of-truth sheet: legal name, public name, address line 1, address line 2, city, region, postal code, primary phone, website, primary category, and opening date. Every agency, intern, and tool should copy from that sheet.
 
 ### Summary: Local SEO
