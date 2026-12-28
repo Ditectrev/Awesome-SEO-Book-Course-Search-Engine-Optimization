@@ -3541,6 +3541,7 @@ Start with Google’s free tools, then add a crawler and one competitive suite i
   - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/), [Sitebulb](https://sitebulb.com/).
   - [Lumar (DeepCrawl)](https://www.lumar.io/), [Botify](https://www.botify.com/), [Oncrawl](https://www.oncrawl.com/) (enterprise).
   - [WebPageTest](https://www.webpagetest.org/), [GTmetrix](https://gtmetrix.com/) for performance deep-dives.
+  - [IsDownNow](https://isdownnow.com/) – free real-time website availability, HTTP status, SSL/TLS, DNS, and outage checker for confirming uptime and crawlability issues.
 
   **All-in-one SEO platforms**
   - [Ahrefs](https://ahrefs.com/), [SEMrush](https://www.semrush.com/), [Moz Pro](https://moz.com/products/pro), similar suites for keywords, links, and audits.
